@@ -76,7 +76,10 @@ export function handleApiError(error: unknown): NextResponse<ApiError> {
  */
 export function validateApiKey(apiKey: string | undefined): void {
   if (!apiKey) {
-    throw new ApiErrorResponse("YouTube API key not configured", 500)
+    throw new ApiErrorResponse(
+      "YouTube API key not configured. Please set YOUTUBE_API_KEY environment variable.",
+      503
+    )
   }
 }
 

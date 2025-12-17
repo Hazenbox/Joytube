@@ -27,6 +27,7 @@ export async function GET(request: NextRequest) {
     try {
       validateApiKey(YOUTUBE_API_KEY)
     } catch (error) {
+      console.error("API key validation failed:", error)
       return handleApiError(error)
     }
 
@@ -215,6 +216,7 @@ export async function GET(request: NextRequest) {
       nextPageToken: searchData.nextPageToken || null,
     })
   } catch (error: unknown) {
+    console.error("Search API error:", error)
     return handleApiError(error)
   }
 }
