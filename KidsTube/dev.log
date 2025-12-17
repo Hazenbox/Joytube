@@ -1,0 +1,28 @@
+Now using node v18.20.8 (npm v10.8.2)
+Starting KidsTube development server with Node.js v18.20.8...
+
+> my-v0-project@0.1.0 dev /Users/upen/Desktop/My Hazen/Products/KidsTube
+> next dev
+
+   ▲ Next.js 15.2.4
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.29.223:3000
+
+ ✓ Starting...
+ ✓ Ready in 7s
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1043ms (677 modules)
+ ⚠ Unsupported metadata themeColor is configured in metadata export in /.well-known/appspecific/com.chrome.devtools.json. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ ⚠ Unsupported metadata themeColor is configured in metadata export in /_next/static/css/app/layout.css. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ ⚠ Unsupported metadata themeColor is configured in metadata export in /_next/static/chunks/webpack.js. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 1221ms
+ GET /_next/static/css/app/layout.css?v=1756563262243 404 in 1212ms
+ GET /_next/static/chunks/webpack.js?v=1756563262243 404 in 1059ms
+ ⚠ Unsupported metadata themeColor is configured in metadata export in /_next/static/chunks/app/page.js. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+ GET /_next/static/chunks/app/page.js 404 in 22ms
+ ✓ Compiled in 225ms (322 modules)
+ ✓ Compiled in 218ms (322 modules)

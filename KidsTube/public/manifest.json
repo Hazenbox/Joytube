@@ -1,0 +1,89 @@
+{
+  "name": "KidsTube - Safe Kids Video App",
+  "short_name": "KidsTube",
+  "description": "A safe and curated YouTube experience for children with parental controls and content filtering",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#ff0000",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["entertainment", "education", "kids"],
+  "icons": [
+    {
+      "src": "/icons/KidsTube_app_icon.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/KidsTube_app_icon.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/KidsTube_app_icon.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/KidsTube_app_icon.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/KidsTube_app_icon.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/KidsTube_logo_splash.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/KidsTube_app_icon.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/KidsTube_logo_splash.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Home",
+      "short_name": "Home",
+      "description": "View all videos",
+      "url": "/?tab=home",
+      "icons": [
+        {
+          "src": "/icons/KidsTube_app_icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Shorts",
+      "short_name": "Shorts",
+      "description": "Watch short videos",
+      "url": "/?tab=shorts",
+      "icons": [
+        {
+          "src": "/icons/KidsTube_app_icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
